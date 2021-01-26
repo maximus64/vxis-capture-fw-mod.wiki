@@ -207,3 +207,16 @@
             * 6 V color bars
             * 7 X box
             * 8~ black
+* Bank 1:
+    * [0x00] devid 1?
+    * [0x01] reset
+        * 0xa5 reset, keep registers setting
+        * 0x5a full reset
+    * [0x02] bank select
+    * [0x03] nothing all 0
+    * ...
+    * [0x10] doesn't do anything?
+    * [0x11] doesn't do anything?
+    * [0x12]
+        * [6] timming/interlace related? make screen glitchy
+    * [0x13] - [0xff] doesn't do anything?
